@@ -1,0 +1,16 @@
+device,molecule,accuracy_ratio_pct,gate_ratio_pct,depth_ratio_pct
+fez,H2,98.94,56.1,53.88
+fez,LiH,98.59,67,66.84
+fez,BeH2,100,84.85,86.31
+kingston,H2,100,57,57.04
+kingston,LiH,97.1,67,66.84
+kingston,BeH2,100,82.5,87.64
+marrakesh,H2,100,55.1,53.79
+marrakesh,LiH,89.23,67,62.05
+marrakesh,BeH2,98.33,89.5,85.92
+pittsburgh,H2,101.15,64,69.66
+pittsburgh,LiH,98.45,63.92,55.37
+pittsburgh,BeH2,98.36,84.85,86.31
+torino,H2,104.21,59.3,58.55
+torino,LiH,88.24,67,68.42
+torino,BeH2,98.15,82.5,86.31

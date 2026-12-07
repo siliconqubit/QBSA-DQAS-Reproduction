@@ -1,0 +1,9 @@
+# Normalize text to LF in the repository so Windows and POSIX checkouts agree.
+* text=auto eol=lf
+
+# Binary or generated artifacts that must never be merged as text.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.zip binary

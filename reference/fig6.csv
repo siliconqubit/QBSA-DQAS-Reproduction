@@ -1,0 +1,10 @@
+condition,molecule,paper_accuracy
+ideal_to_ideal,H2,0.95
+ideal_to_ideal,LiH,0.94
+ideal_to_ideal,BeH2,0.85
+ideal_to_noisy,H2,0.9
+ideal_to_noisy,LiH,0.67
+ideal_to_noisy,BeH2,0.51
+noisy_to_noisy,H2,0.94
+noisy_to_noisy,LiH,0.71
+noisy_to_noisy,BeH2,0.54

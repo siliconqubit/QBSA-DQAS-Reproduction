@@ -1,0 +1,16 @@
+device,molecule,paper_accuracy
+fez,H2,0.94
+fez,LiH,0.71
+fez,BeH2,0.54
+kingston,H2,0.99
+kingston,LiH,0.69
+kingston,BeH2,0.56
+marrakesh,H2,0.97
+marrakesh,LiH,0.65
+marrakesh,BeH2,0.6
+pittsburgh,H2,0.87
+pittsburgh,LiH,0.74
+pittsburgh,BeH2,0.61
+torino,H2,0.95
+torino,LiH,0.68
+torino,BeH2,0.54
